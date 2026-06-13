@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.DS_Store
+public/models/greek_temple.glb
+public/models/greek_structure.glb
+public/models/snake_model.glb
+public/models/3D/greek_temple.glb
+public/models/3D/the_great_drawing_room.glb
